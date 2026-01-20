@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { margin:0; background:transparent; font-family:Arial; color:white; }
+    .scoreboard { display:flex; justify-content:center; align-items:center; background:rgba(0,0,0,0.7); padding:10px; width:100%; }
+    .team { text-align:center; width:40%; }
+    .logo { width:80px; height:80px; }
+    .score { font-size:60px; font-weight:bold; }
+    .vs { font-size:40px; padding:0 20px; }
+  </style>
+</head>
+<body>
+  <div class="scoreboard">
+    <div class="team">
+      <img class="logo" src="https://example.com/miami-logo.png">
+      <div>Miami</div>
+      <div class="score" id="miami-score">0</div>
+    </div>
+    <div class="vs">VS</div>
+    <div class="team">
+      <img class="logo" src="https://example.com/indiana-logo.png">
+      <div>Indiana</div>
+      <div class="score" id="indiana-score">0</div>
+    </div>
+  </div>
+  <!-- Add JS for updates or use manual edit -->
+</body>
+</html>
